@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Dropout Prediction</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+
+input::placeholder{color:rgba(255,255,255,0.85);}
+
+body{
+min-height:100vh;
+background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+url("https://images.unsplash.com/photo-1523240795612-9a054b0db644");
+background-size:cover;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.wrapper{
+width:95%;max-width:1200px;display:flex;
+border-radius:20px;overflow:hidden;
+box-shadow:0 10px 40px rgba(0,0,0,0.5);
+}
+
+.left{
+width:40%;background:rgba(0,0,0,0.5);
+color:white;padding:40px;
+display:flex;flex-direction:column;justify-content:center;
+}
+
+.right{
+width:60%;background:rgba(255,255,255,0.15);
+backdrop-filter:blur(18px);
+padding:25px;overflow-y:auto;max-height:90vh;
+}
+
+form{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+
+input{
+padding:12px;border:none;border-radius:10px;
+background:rgba(255,255,255,0.25);color:white;
+}
+
+button{
+grid-column:span 2;
+padding:14px;border:none;border-radius:10px;
+background:linear-gradient(45deg,#00c6ff,#0072ff);
+color:white;font-size:18px;cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+
+<div class="left">
+<h1>🎓 Student Dropout Predictor</h1>
+<p>AI system to predict dropout risk.</p>
+</div>
+
+<div class="right">
+
+<form action="/predict" method="post">
+
+<input name="Marital status" placeholder="Marital status" required>
+<input name="Application mode" placeholder="Application mode" required>
+<input name="Application order" placeholder="Application order" required>
+<input name="Course" placeholder="Course" required>
+<input name="Daytime/evening attendance" placeholder="Daytime/evening attendance" required>
+<input name="Previous qualification" placeholder="Previous qualification" required>
+<input name="Previous qualification (grade)" placeholder="Previous qualification grade" required>
+<input name="Nacionality" placeholder="Nationality" required>
+<input name="Mother's qualification" placeholder="Mother qualification" required>
+<input name="Father's qualification" placeholder="Father qualification" required>
+<input name="Mother's occupation" placeholder="Mother occupation" required>
+<input name="Father's occupation" placeholder="Father occupation" required>
+<input name="Admission grade" placeholder="Admission grade" required>
+<input name="Displaced" placeholder="Displaced" required>
+<input name="Educational special needs" placeholder="Educational needs" required>
+<input name="Debtor" placeholder="Debtor" required>
+<input name="Tuition fees up to date" placeholder="Tuition up to date" required>
+<input name="Gender" placeholder="Gender" required>
+<input name="Scholarship holder" placeholder="Scholarship holder" required>
+<input name="Age at enrollment" placeholder="Age at enrollment" required>
+<input name="International" placeholder="International" required>
+
+<input name="Curricular units 1st sem (credited)" placeholder="1st sem credited" required>
+<input name="Curricular units 1st sem (enrolled)" placeholder="1st sem enrolled" required>
+<input name="Curricular units 1st sem (evaluations)" placeholder="1st sem evaluations" required>
+<input name="Curricular units 1st sem (approved)" placeholder="1st sem approved" required>
+<input name="Curricular units 1st sem (grade)" placeholder="1st sem grade" required>
+<input name="Curricular units 1st sem (without evaluations)" placeholder="1st sem without eval" required>
+
+<input name="Curricular units 2nd sem (credited)" placeholder="2nd sem credited" required>
+<input name="Curricular units 2nd sem (enrolled)" placeholder="2nd sem enrolled" required>
+<input name="Curricular units 2nd sem (evaluations)" placeholder="2nd sem evaluations" required>
+<input name="Curricular units 2nd sem (approved)" placeholder="2nd sem approved" required>
+<input name="Curricular units 2nd sem (grade)" placeholder="2nd sem grade" required>
+<input name="Curricular units 2nd sem (without evaluations)" placeholder="2nd sem without eval" required>
+
+<input name="Unemployment rate" placeholder="Unemployment rate" required>
+<input name="Inflation rate" placeholder="Inflation rate" required>
+<input name="GDP" placeholder="GDP" required>
+
+<button type="submit">Predict Dropout Risk</button>
+
+</form>
+</div>
+</div>
+
+</body>
+</html>
